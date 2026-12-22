@@ -7,7 +7,9 @@
 ```
 text-reader/
 ├── SKILL.md            # 技能定义（触发条件、能力、流程）
-├── reader.py           # 工具脚本：read_text、count_words
+├── reader.py           # 阅读器工具：read_text、count_words
+├── agent.py            # 智能体：接收指令，对照 Skill 调用阅读器
+├── test.txt            # 示例测试文本
 └── README.md
 ```
 
@@ -17,13 +19,10 @@ text-reader/
 - 统计字符数量
 - 归纳文本要点、提取关键词和条目
 
-## 运行测试
+## 运行方式
 
-在当前目录准备一个 `test.txt`，执行：
-
-```bash
-python reader.py
-```
+- 直接调用阅读器：`python reader.py`（需当前目录有 `test.txt`）
+- 运行智能体：`python agent.py`，按提示输入指令（如“读文件”“统计字数”）
 
 ## 说明
 
