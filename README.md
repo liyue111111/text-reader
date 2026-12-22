@@ -7,8 +7,7 @@
 ```
 text-reader/
 ├── SKILL.md            # 技能定义（触发条件、能力、流程）
-├── scripts/
-│   └── reader.py       # 工具脚本：read_text、count_words
+├── reader.py           # 工具脚本：read_text、count_words
 └── README.md
 ```
 
@@ -20,10 +19,10 @@ text-reader/
 
 ## 运行测试
 
-在 `scripts` 目录旁准备一个 `test.txt`，执行：
+在当前目录准备一个 `test.txt`，执行：
 
 ```bash
-python scripts/reader.py
+python reader.py
 ```
 
 ## 说明
