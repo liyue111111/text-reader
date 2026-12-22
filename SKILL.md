@@ -16,13 +16,13 @@ description: "读取本地 txt 文本文件，通读后总结要点、统计字�
 ## 工作流程
 
 1. 确认文件路径和用户需求（读取 / 统计 / 归纳 / 提取）。
-2. 调用 `scripts/reader.py` 的 `read_text` 读取文件内容。
+2. 调用 `reader.py` 的 `read_text` 读取文件内容。
 3. 需要字数时调用 `count_words` 统计字符数。
 4. 按需求整理结果，先给结论再给细节；以原文为准，不编造内容。
 
 ## 文件说明
 
-- `scripts/reader.py`：工具脚本，提供 `read_text(file_path)` 和 `count_words(text)`。
+- `reader.py`：工具脚本，提供 `read_text(file_path)` 和 `count_words(text)`。
 
 ## 限制
 
