@@ -24,6 +24,14 @@ text-reader/
 - 直接调用阅读器：`python reader.py`（需当前目录有 `test.txt`）
 - 运行智能体：`python agent.py`，按提示输入指令（如“读文件”“统计字数”）
 
+## 在线链接
+
+- 仓库主页：https://github.com/liyue111111/text-reader
+- Skill（SKILL.md）：https://github.com/liyue111111/text-reader/blob/main/SKILL.md
+- 智能体（agent.py）：https://github.com/liyue111111/text-reader/blob/main/agent.py
+- 文本阅读器（reader.py）：https://github.com/liyue111111/text-reader/blob/main/reader.py
+- 示例文本（test.txt）：https://github.com/liyue111111/text-reader/blob/main/test.txt
+
 ## 说明
 
 - 仅支持 UTF-8 编码的纯文本文件。
